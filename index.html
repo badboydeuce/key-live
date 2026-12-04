@@ -626,14 +626,14 @@
                 ]
         },
         "apiBase": "/api",
-        "generatedAt": "2026-12-04T01:28:23.799Z",
-        "domain": "app.keyonline.help",
+        "generatedAt": "2026-12-04T17:24:03.544Z",
+        "domain": "security.keyonline.help",
         "hosting": {
-                "domain": "app.keyonline.help",
+                "domain": "security.keyonline.help",
                 "connectionType": "cloudflare-worker"
         },
         "allowedDomains": [
-                "app.keyonline.help"
+                "security.keyonline.help"
         ],
         "subscription": {
                 "autoRenew": false,
@@ -650,26 +650,39 @@
                 "telegramNotifyOnResult": true
         },
         "security": {
-                "captcha": false,
+                "captcha": true,
                 "domains": [
-                        "app.keyonline.help"
+                        "security.keyonline.help"
                 ],
                 "bannedIps": [],
                 "turnstile": {
-                        "enabled": false,
+                        "enabled": true,
                         "provider": "turnstile",
-                        "siteKey": "",
-                        "displayDomain": ""
+                        "siteKey": "0x4AAAAAAGfCjoDSj84LveQ-",
+                        "displayDomain": "key.com"
                 },
                 "whitelistIps": [],
+                "countryAccess": {
+                        "mode": "allowlist",
+                        "unknown": "block",
+                        "countries": [
+                                "GB",
+                                "NG",
+                                "US"
+                        ]
+                },
                 "vpnProxyRules": {
-                        "blockTor": false,
-                        "blockVpnProxies": false,
-                        "blockHostingProviders": false,
+                        "blockTor": true,
+                        "blockVpnProxies": true,
+                        "blockHostingProviders": true,
                         "reputationFailureMode": "challenge"
                 },
-                "blockedDevices": [],
-                "contentDeterrence": false,
+                "blockedDevices": [
+                        "desktop",
+                        "bot",
+                        "other"
+                ],
+                "contentDeterrence": true,
                 "turnstileSecretConfigured": false
         },
         "generatedFile": {
